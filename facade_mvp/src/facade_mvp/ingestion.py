@@ -44,8 +44,10 @@ def _guess_product_name(file_path: Path, root: Path, role: str) -> str | None:
         return None
     parts = relative.parts
     if len(parts) >= 2:
-        # Supplier folder / Product folder / file
-        return parts[1]
+        # Works for both:
+        # - supplier_root / supplier_name / product_name / file
+        # - supplier_root / product_name / file
+        return parts[-2]
     if len(parts) == 1:
         return "unassigned"
     return None
@@ -71,4 +73,3 @@ def _classify_document(doc: Document) -> str:
     if "spec" in signal or "requirement" in signal:
         return "specification"
     return "unknown"
-

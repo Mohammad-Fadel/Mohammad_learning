@@ -1,0 +1,87 @@
+{
+  "summary": {
+    "MISSING_EVIDENCE": 4,
+    "PARTIAL": 1
+  },
+  "unsupported_files": [],
+  "metadata": {
+    "contractor_dir": "/Users/mohammadabdollah/Mohammad_learning/facade_mvp/data/projects/Project_A/contractor_docs",
+    "supplier_dir": "/Users/mohammadabdollah/Mohammad_learning/facade_mvp/data/producers/\u0645\u0648\u0631\u062f",
+    "contractor_documents_discovered": 22,
+    "supplier_documents_discovered": 1,
+    "requirements_extracted": 1444,
+    "capabilities_extracted": 1
+  },
+  "matches": [
+    {
+      "key": "acoustic",
+      "label": "Acoustic Performance",
+      "status": "MISSING_EVIDENCE",
+      "requirement_value": null,
+      "requirement_unit": "dB",
+      "matched_value": null,
+      "matched_unit": null,
+      "matched_product": null,
+      "reasoning": "No supplier evidence found for this requirement key.",
+      "requirement_source": "/Users/mohammadabdollah/Mohammad_learning/facade_mvp/data/projects/Project_A/contractor_docs/Employer_s_Requirement_-_Aluminum_and_Glazing_Golf_Villas_2.pdf",
+      "capability_source": null,
+      "confidence": 0.35
+    },
+    {
+      "key": "system_type",
+      "label": "System Type",
+      "status": "MISSING_EVIDENCE",
+      "requirement_value": null,
+      "requirement_unit": null,
+      "matched_value": null,
+      "matched_unit": null,
+      "matched_product": null,
+      "reasoning": "No supplier evidence found for this requirement key.",
+      "requirement_source": "/Users/mohammadabdollah/Mohammad_learning/facade_mvp/data/projects/Project_A/contractor_docs/R04-A07D02-DAE-SPC-AR-0015_-_PART_D_-_Archt_l_Cv_l.pdf",
+      "capability_source": null,
+      "confidence": 0.35
+    },
+    {
+      "key": "finish",
+      "label": "Finish",
+      "status": "MISSING_EVIDENCE",
+      "requirement_value": null,
+      "requirement_unit": null,
+      "matched_value": null,
+      "matched_unit": null,
+      "matched_product": null,
+      "reasoning": "No supplier evidence found for this requirement key.",
+      "requirement_source": "/Users/mohammadabdollah/Mohammad_learning/facade_mvp/data/projects/Project_A/contractor_docs/BOQ_R04-R09C15.xlsx",
+      "capability_source": null,
+      "confidence": 0.35
+    },
+    {
+      "key": "air_tightness",
+      "label": "Air Tightness",
+      "status": "MISSING_EVIDENCE",
+      "requirement_value": null,
+      "requirement_unit": null,
+      "matched_value": null,
+      "matched_unit": null,
+      "matched_product": null,
+      "reasoning": "No supplier evidence found for this requirement key.",
+      "requirement_source": "/Users/mohammadabdollah/Mohammad_learning/facade_mvp/data/projects/Project_A/contractor_docs/BOQ_R04-R09C15.xlsx",
+      "capability_source": null,
+      "confidence": 0.35
+    },
+    {
+      "key": "thermal_uw",
+      "label": "Thermal U-Value (Uw)",
+      "status": "PARTIAL",
+      "requirement_value": null,
+      "requirement_unit": "W/m2K",
+      "matched_value": 1.9,
+      "matched_unit": "W/m2K",
+      "matched_product": "\u0645\u0646\u062a\u062c_\u0632\u062c\u0627\u062c",
+      "reasoning": "Potential evidence found, but confidence is low and numeric comparison is unavailable.",
+      "requirement_source": "/Users/mohammadabdollah/Mohammad_learning/facade_mvp/data/projects/Project_A/contractor_docs/R04-A07D02-DAE-SPC-FA-0005_-_C1_NEW_IFC.pdf",
+      "capability_source": "/Users/mohammadabdollah/Mohammad_learning/facade_mvp/data/producers/\u0645\u0648\u0631\u062f/\u0645\u0646\u062a\u062c_\u0632\u062c\u0627\u062c/catalog.txt",
+      "confidence": 0.45
+    }
+  ]
+}

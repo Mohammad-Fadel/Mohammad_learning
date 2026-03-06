@@ -1,0 +1,88 @@
+{
+  "summary": {
+    "PASS": 1,
+    "PARTIAL": 2,
+    "MISSING_EVIDENCE": 2
+  },
+  "unsupported_files": [],
+  "metadata": {
+    "contractor_dir": "/Users/mohammadabdollah/Mohammad_learning/facade_mvp/data/projects/Project_A/contractor_docs",
+    "supplier_dir": "/Users/mohammadabdollah/Mohammad_learning/facade_mvp/data/producers/SS",
+    "contractor_documents_discovered": 22,
+    "supplier_documents_discovered": 30,
+    "requirements_extracted": 1444,
+    "capabilities_extracted": 3783
+  },
+  "matches": [
+    {
+      "key": "acoustic",
+      "label": "Acoustic Performance",
+      "status": "PASS",
+      "requirement_value": 20.0,
+      "requirement_unit": "dB",
+      "matched_value": 32.0,
+      "matched_unit": "dB",
+      "matched_product": "sl410-configurations-de-en_9.pdf",
+      "reasoning": "Supplier value meets or exceeds the required minimum limit.",
+      "requirement_source": "/Users/mohammadabdollah/Mohammad_learning/facade_mvp/data/projects/Project_A/contractor_docs/Employer_s_Requirement_-_Aluminum_and_Glazing_Golf_Villas_2.pdf",
+      "capability_source": "/Users/mohammadabdollah/Mohammad_learning/facade_mvp/data/producers/SS/bifold/sl410-configurations-de-en_9.pdf",
+      "confidence": 0.85
+    },
+    {
+      "key": "system_type",
+      "label": "System Type",
+      "status": "PARTIAL",
+      "requirement_value": null,
+      "requirement_unit": null,
+      "matched_value": null,
+      "matched_unit": null,
+      "matched_product": "bi-folding-doors-brochure-en.pdf",
+      "reasoning": "Keyword evidence found but numeric comparison is unavailable.",
+      "requirement_source": "/Users/mohammadabdollah/Mohammad_learning/facade_mvp/data/projects/Project_A/contractor_docs/R04-A07D02-DAE-SPC-AR-0015_-_PART_D_-_Archt_l_Cv_l.pdf",
+      "capability_source": "/Users/mohammadabdollah/Mohammad_learning/facade_mvp/data/producers/SS/bifold/bi-folding-doors-brochure-en.pdf",
+      "confidence": 0.6
+    },
+    {
+      "key": "finish",
+      "label": "Finish",
+      "status": "MISSING_EVIDENCE",
+      "requirement_value": null,
+      "requirement_unit": null,
+      "matched_value": null,
+      "matched_unit": null,
+      "matched_product": null,
+      "reasoning": "No supplier evidence found for this requirement key.",
+      "requirement_source": "/Users/mohammadabdollah/Mohammad_learning/facade_mvp/data/projects/Project_A/contractor_docs/BOQ_R04-R09C15.xlsx",
+      "capability_source": null,
+      "confidence": 0.35
+    },
+    {
+      "key": "air_tightness",
+      "label": "Air Tightness",
+      "status": "MISSING_EVIDENCE",
+      "requirement_value": null,
+      "requirement_unit": null,
+      "matched_value": null,
+      "matched_unit": null,
+      "matched_product": null,
+      "reasoning": "No supplier evidence found for this requirement key.",
+      "requirement_source": "/Users/mohammadabdollah/Mohammad_learning/facade_mvp/data/projects/Project_A/contractor_docs/BOQ_R04-R09C15.xlsx",
+      "capability_source": null,
+      "confidence": 0.35
+    },
+    {
+      "key": "thermal_uw",
+      "label": "Thermal U-Value (Uw)",
+      "status": "PARTIAL",
+      "requirement_value": null,
+      "requirement_unit": "W/m2K",
+      "matched_value": null,
+      "matched_unit": "W/m2K",
+      "matched_product": "bi-folding-doors-brochure-en.pdf",
+      "reasoning": "Potential evidence found, but confidence is low and numeric comparison is unavailable.",
+      "requirement_source": "/Users/mohammadabdollah/Mohammad_learning/facade_mvp/data/projects/Project_A/contractor_docs/R04-A07D02-DAE-SPC-FA-0005_-_C1_NEW_IFC.pdf",
+      "capability_source": "/Users/mohammadabdollah/Mohammad_learning/facade_mvp/data/producers/SS/bifold/bi-folding-doors-brochure-en.pdf",
+      "confidence": 0.45
+    }
+  ]
+}

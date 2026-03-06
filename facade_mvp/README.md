@@ -2,6 +2,9 @@
 
 Lean, deterministic MVP pipeline for checking contractor facade requirements against supplier product documents.
 
+Full technical documentation:
+- `/Users/mohammadabdollah/Mohammad_learning/facade_mvp/TECHNICAL_DOCUMENTATION.md`
+
 ## What this MVP does
 - Ingests contractor and supplier folders recursively.
 - Extracts text from `pdf`, `docx`, `xlsx`, and `txt` files.
