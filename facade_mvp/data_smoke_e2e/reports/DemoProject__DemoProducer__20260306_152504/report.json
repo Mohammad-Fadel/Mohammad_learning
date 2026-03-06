@@ -1,0 +1,44 @@
+{
+  "summary": {
+    "PASS": 2
+  },
+  "unsupported_files": [],
+  "metadata": {
+    "contractor_dir": "/Users/mohammadabdollah/Mohammad_learning/facade_mvp/data_smoke_e2e/projects/DemoProject/contractor_docs",
+    "supplier_dir": "/Users/mohammadabdollah/Mohammad_learning/facade_mvp/data_smoke_e2e/producers/DemoProducer",
+    "contractor_documents_discovered": 1,
+    "supplier_documents_discovered": 1,
+    "requirements_extracted": 2,
+    "capabilities_extracted": 2
+  },
+  "matches": [
+    {
+      "key": "thermal_uw",
+      "label": "Thermal U-Value (Uw)",
+      "status": "PASS",
+      "requirement_value": 2.0,
+      "requirement_unit": "W/m2K",
+      "matched_value": 1.8,
+      "matched_unit": "W/m2K",
+      "matched_product": "product.txt",
+      "reasoning": "Supplier value is within the required maximum limit.",
+      "requirement_source": "/Users/mohammadabdollah/Mohammad_learning/facade_mvp/data_smoke_e2e/projects/DemoProject/contractor_docs/spec.txt",
+      "capability_source": "/Users/mohammadabdollah/Mohammad_learning/facade_mvp/data_smoke_e2e/producers/DemoProducer/ProdA/product.txt",
+      "confidence": 0.85
+    },
+    {
+      "key": "acoustic",
+      "label": "Acoustic Performance",
+      "status": "PASS",
+      "requirement_value": 30.0,
+      "requirement_unit": "dB",
+      "matched_value": 35.0,
+      "matched_unit": "dB",
+      "matched_product": "product.txt",
+      "reasoning": "Supplier value meets or exceeds the required minimum limit.",
+      "requirement_source": "/Users/mohammadabdollah/Mohammad_learning/facade_mvp/data_smoke_e2e/projects/DemoProject/contractor_docs/spec.txt",
+      "capability_source": "/Users/mohammadabdollah/Mohammad_learning/facade_mvp/data_smoke_e2e/producers/DemoProducer/ProdA/product.txt",
+      "confidence": 0.85
+    }
+  ]
+}

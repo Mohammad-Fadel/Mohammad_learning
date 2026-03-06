@@ -7,7 +7,7 @@ import subprocess
 import zipfile
 from xml.etree import ElementTree as ET
 
-SUPPORTED_TEXT_EXTENSIONS = {".pdf", ".docx", ".xlsx"}
+SUPPORTED_TEXT_EXTENSIONS = {".pdf", ".docx", ".xlsx", ".txt"}
 
 
 def extract_text(file_path: Path) -> str:
@@ -18,7 +18,21 @@ def extract_text(file_path: Path) -> str:
         return _extract_docx_text(file_path)
     if extension == ".xlsx":
         return _extract_xlsx_text(file_path)
+    if extension == ".txt":
+        return _extract_txt_text(file_path)
     return ""
+
+
+def _extract_txt_text(file_path: Path) -> str:
+    try:
+        return file_path.read_text(encoding="utf-8")
+    except UnicodeDecodeError:
+        try:
+            return file_path.read_text(encoding="latin-1")
+        except Exception:
+            return ""
+    except Exception:
+        return ""
 
 
 def _extract_pdf_text(file_path: Path) -> str:

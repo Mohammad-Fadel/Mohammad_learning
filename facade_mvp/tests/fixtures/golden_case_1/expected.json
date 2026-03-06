@@ -1,0 +1,14 @@
+{
+  "statuses": {
+    "thermal_uw": "FAIL",
+    "acoustic": "PASS",
+    "fire_rating": "MISSING_EVIDENCE",
+    "air_tightness": "PARTIAL"
+  },
+  "summary": {
+    "PASS": 1,
+    "PARTIAL": 1,
+    "FAIL": 1,
+    "MISSING_EVIDENCE": 1
+  }
+}

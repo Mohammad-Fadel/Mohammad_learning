@@ -1,0 +1,5 @@
+Facade specification requirements:
+Thermal U-Value (Uw) shall not exceed 1.8 W/m2K.
+Acoustic performance shall be minimum 35 dB.
+Fire rating shall be minimum 60 min.
+Air tightness must comply with project requirement.

@@ -1,0 +1,2 @@
+Thermal U-Value (Uw) shall not exceed 2.0 W/m2K.
+Acoustic performance shall be minimum 30 dB.

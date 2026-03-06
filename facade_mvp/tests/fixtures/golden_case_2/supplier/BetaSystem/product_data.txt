@@ -1,0 +1,4 @@
+BetaSystem submittal:
+Thermal U-Value (Uw) tested at 1.6 W/m2K.
+Acoustic performance tested at 35 dB.
+Warranty period is 12 years.

@@ -1,0 +1,4 @@
+AlphaSystem technical submittal:
+Thermal U-Value (Uw) tested at 2.2 W/m2K.
+Acoustic performance certified at 38 dB.
+Air tightness classification available per lab test.

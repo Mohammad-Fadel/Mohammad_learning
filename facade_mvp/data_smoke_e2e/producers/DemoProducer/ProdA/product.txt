@@ -1,0 +1,2 @@
+Thermal U-Value (Uw) tested at 1.8 W/m2K.
+Acoustic performance tested at 35 dB.

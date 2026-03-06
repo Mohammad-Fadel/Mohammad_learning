@@ -1,0 +1,4 @@
+Facade requirements:
+Thermal U-Value (Uw) shall not exceed 2.0 W/m2K.
+Acoustic performance shall be minimum 32 dB.
+Warranty shall be minimum 10 years.
