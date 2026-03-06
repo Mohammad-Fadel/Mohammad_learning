@@ -1,0 +1,1 @@
+Thermal U-Value (Uw) tested at 1.9 W/m2K.

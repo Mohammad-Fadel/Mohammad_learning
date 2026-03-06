@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from facade_mvp.webapp import _list_state, _parse_multipart
+from facade_mvp.webapp import _list_state, _parse_multipart, _safe_name
 
 
 def _build_multipart(fields: dict[str, str], files: list[tuple[str, str, bytes]], boundary: str) -> bytes:
@@ -64,3 +64,8 @@ def test_list_state_groups_projects_and_products(tmp_path: Path) -> None:
     assert state["producers"][0]["products"][0]["name"] == "Prod1"
     assert state["producers"][0]["products"][0]["files"] == 1
 
+
+def test_safe_name_supports_unicode() -> None:
+    assert _safe_name("Sample Supplier 2 (Solarlux)", fallback="") == "Sample_Supplier_2_Solarlux"
+    assert _safe_name("مورد", fallback="") == "مورد"
+    assert _safe_name("منتج زجاج", fallback="") == "منتج_زجاج"

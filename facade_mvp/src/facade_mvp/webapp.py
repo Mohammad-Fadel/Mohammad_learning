@@ -21,7 +21,7 @@ def _project_root() -> Path:
 
 
 def _safe_name(raw: str, fallback: str = "item") -> str:
-    cleaned = re.sub(r"[^A-Za-z0-9._-]+", "_", raw.strip())
+    cleaned = re.sub(r"[^\w.-]+", "_", raw.strip(), flags=re.UNICODE)
     cleaned = cleaned.strip("._-")
     return cleaned or fallback
 
@@ -849,4 +849,3 @@ INDEX_HTML = """<!doctype html>
 
 if __name__ == "__main__":
     raise SystemExit(main())
-
