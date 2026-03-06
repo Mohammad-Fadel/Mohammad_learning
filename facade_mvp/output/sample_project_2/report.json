@@ -1,0 +1,30 @@
+{
+  "summary": {
+    "PARTIAL": 1
+  },
+  "unsupported_files": [],
+  "metadata": {
+    "contractor_dir": "/Users/mohammadabdollah/Mohammad_learning/MVP Workshop/Contractor Side/Project Sample No.2",
+    "supplier_dir": "/Users/mohammadabdollah/Mohammad_learning/MVP Workshop/Supplier Side",
+    "contractor_documents_discovered": 6,
+    "supplier_documents_discovered": 60,
+    "requirements_extracted": 30,
+    "capabilities_extracted": 677
+  },
+  "matches": [
+    {
+      "key": "system_type",
+      "label": "System Type",
+      "status": "PARTIAL",
+      "requirement_value": null,
+      "requirement_unit": null,
+      "matched_value": null,
+      "matched_unit": null,
+      "matched_product": "Hinged Door 70TT",
+      "reasoning": "Potential evidence found, but confidence is low and numeric comparison is unavailable.",
+      "requirement_source": "/Users/mohammadabdollah/Mohammad_learning/MVP Workshop/Contractor Side/Project Sample No.2/Sedra 678 Aluminium BoQ.xlsx",
+      "capability_source": "/Users/mohammadabdollah/Mohammad_learning/MVP Workshop/Supplier Side/Supplier Sample 1 (Aluk)/Hinged Door 70TT/70TT DOOR TECHNICAL SUBMITTAL - C15.pdf",
+      "confidence": 0.45
+    }
+  ]
+}
